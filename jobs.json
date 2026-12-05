@@ -1,7 +1,7 @@
 {
   "title": "JobFlow",
-  "updated": "2026-12-04 12:05",
-  "total_jobs": 254,
+  "updated": "2026-12-05 05:16",
+  "total_jobs": 250,
   "filters": {
     "regions": [
       "latin_america",
@@ -58,7 +58,7 @@
     {
       "slug": "cad_designer",
       "label": "CAD / Industrial Design",
-      "job_count": 79,
+      "job_count": 75,
       "jobs": [
         {
           "title": "Autocad inventor",
@@ -96,7 +96,7 @@
           "region": "us_canada_europe",
           "description": "I am looking for a highly experienced CAD designer specialising in ZAMAK pressure die casting to develop an original 3D tourist souvenir magnet featuring a UK landmark.\r\n\r\n1. Dimensions and construction\r\n\r\n* Magnet size: approximately 75–80 mm wide.\r\n* Hollow construction.\r\n* Rear wall thickness: ap... | Skills: 3D Modeling, 3D Design Services, Product Engineering Services, Industrial Design Services, 3D Printing Design",
           "workplace": "Remote",
-          "posted_at": "2026-12-03",
+          "posted_at": "2026-12-05",
           "score": 10,
           "specialties": [
             "cad_designer"
@@ -194,7 +194,7 @@
           "region": "us_canada_europe",
           "description": "I need to transform a stl helmet model into a 3D cad model and make some changes both on outside and inside parts. I need to transform a stl helmet model into a 3D cad model and make some changes both on outside and inside parts. | Skills: 3D Modeling, Industrial Design Services, 3D Product Modeling",
           "workplace": "Remote",
-          "posted_at": "2026-12-04",
+          "posted_at": "2026-12-05",
           "score": 8,
           "specialties": [
             "cad_designer"
@@ -348,35 +348,21 @@
           "region": "us_canada_europe",
           "description": "Hi there,\r\n\r\nMy name is Salvador, and my business partner and I are looking for a CAD designer to assist us with an existing wallet-chain project.\r\n\r\nWe have the entire wallet-chain design completed and are specifically looking for someone to help us design the **clip mechanism**. We can provide all... | Skills: 3D Design Services, 3D Modeling, Engineering Design",
           "workplace": "Remote",
+          "posted_at": "2026-12-05",
+          "score": 6,
+          "specialties": [
+            "cad_designer"
+          ]
+        },
+        {
+          "title": "Grasshopper Script Adaptation: Sheet Gyroid Cycling Insert (TPU 95A)",
+          "url": "https://www.cadcrowd.com/job/11796-grasshopper-script-adaptation-sheet-gyroid",
+          "source": "CadCrowd",
+          "country": "France",
+          "region": "us_canada_europe",
+          "description": "We are looking for an experienced Grasshopper / Rhino developer to adapt an existing field-driven/voxel Grasshopper script (originally built for a shoe sole) to a new anatomical cycling pad geometry ($140.7 \\times 177 \\text{ mm}$).Key Requirements:Adapt existing .gh logic to the new footprint and zo... | Skills: 3D Printing Design, Design for Additive Manufacturing, 3D Design Services",
+          "workplace": "Remote",
           "posted_at": "2026-12-04",
-          "score": 6,
-          "specialties": [
-            "cad_designer"
-          ]
-        },
-        {
-          "title": "Test a SOLIDWORKS add-in",
-          "url": "https://www.cadcrowd.com/job/10805-test-a-solidworks-add-in",
-          "source": "CadCrowd",
-          "country": "United States",
-          "region": "us_canada_europe",
-          "description": "Hi, I'm Jeff. I'm building Vector, an add-in for SOLIDWORKS that helps with CAD tasks in your normal workflow.\r\n\r\nI'm looking for people who already use SOLIDWORKS to try it for a paid 10-minute test. I'd like honest feedback on a small CAD task: what helps, what is confusing and where it gets stuck... | Skills: CAD Design File Validation, SolidWorks Design Services, SolidWorks Engineering Services",
-          "workplace": "Remote",
-          "posted_at": "2026-11-28",
-          "score": 6,
-          "specialties": [
-            "cad_designer"
-          ]
-        },
-        {
-          "title": "Test an Autodesk Fusion add-in",
-          "url": "https://www.cadcrowd.com/job/10552-test-an-autodesk-fusion-add-in",
-          "source": "CadCrowd",
-          "country": "United States",
-          "region": "us_canada_europe",
-          "description": "Hi, I'm Jeff. I'm building Vector, an add-in for Autodesk Fusion that helps with tasks like constraining sketches, organizing the feature tree and fixing modeling errors.\r\n\r\nI'm looking for people who already use Fusion to try the add-in for a paid 10-minute test. I'd like honest feedback on a small... | Skills: CAD Design File Validation, Mechanical Design Services, 3D Design Services",
-          "workplace": "Remote",
-          "posted_at": "2026-11-28",
           "score": 6,
           "specialties": [
             "cad_designer"
@@ -398,7 +384,7 @@
         },
         {
           "title": "Diseñador SolidWorks + Soporte a Producción",
-          "url": "https://www.computrabajo.com.co/ofertas-de-trabajo/oferta-de-trabajo-de-disenador-solidworks-soporte-a-produccion-con-experiencia-en-giron-B49D23C8728116BA61373E686DCF3405#lc=ListOffers-Score3-14",
+          "url": "https://www.computrabajo.com.co/ofertas-de-trabajo/oferta-de-trabajo-de-disenador-solidworks-soporte-a-produccion-con-experiencia-en-giron-B49D23C8728116BA61373E686DCF3405#lc=ListOffers-Score3-18",
           "source": "Computrabajo",
           "country": "Colombia",
           "region": "latin_america",
@@ -419,7 +405,7 @@
           "region": "us_canada_europe",
           "description": "We are Soaring Eagle HD, a Canadian manufacturer of custom aluminum drawer packs for service and work trucks. We are looking for an experienced DriveWorks specialist to automate our existing SOLIDWORKS designs and manufacturing processes using DriveWorks Solo.\r\n\r\nOur products are already designed in... | Skills: SolidWorks Design Services, Sheet Metal Design, Manufacturing Drawings",
           "workplace": "Remote",
-          "posted_at": "2026-12-03",
+          "posted_at": "2026-12-04",
           "score": 4,
           "specialties": [
             "cad_designer"
@@ -447,7 +433,7 @@
           "region": "other",
           "description": "**Requirements: 1 W full-duplex mesh voice radio module**\r\n\r\n1. **Original design.** The module must be our own design, with our own circuit, board layout, firmware and command set. Engineers must not open, scan, decompile or copy any existing commercial module, its firmware or its software, and sho... | Skills: Internet of Things (IoT), Electronic Prototyping and Design Services, Radio Frequency Engineering and Design Services, Electronics Design Service",
           "workplace": "Remote",
-          "posted_at": "2026-12-01",
+          "posted_at": "2026-12-04",
           "score": 4,
           "specialties": [
             "cad_designer"
@@ -461,7 +447,7 @@
           "region": "us_canada_europe",
           "description": "Hello,\r\n\r\nI am developing an advanced handheld electrochemical sensing device called NeuroTaste and am looking for an experienced electronics and mechanical design engineer to complete the prototype engineering.\r\n\r\nAttached is the consolidated NeuroTaste engineering package, Revision D.4.2.\r\n\r\nThe p... | Skills: Industrial Design Services, Medical Devices Design, Product Engineering Services, Electronic Prototyping and Design Services, Electronics Design Service",
           "workplace": "Remote",
-          "posted_at": "2026-12-03",
+          "posted_at": "2026-12-04",
           "score": 4,
           "specialties": [
             "cad_designer"
@@ -553,7 +539,7 @@
         },
         {
           "title": "Dibujante Arquitectónico Senior, Inglés Intermedio (Medellin)",
-          "url": "https://www.computrabajo.com.co/ofertas-de-trabajo/oferta-de-trabajo-de-dibujante-arquitectonico-senior-ingles-intermedio-medellin-en-medellin-7696063A898C33AA61373E686DCF3405#lc=ListOffers-Score3-10",
+          "url": "https://www.computrabajo.com.co/ofertas-de-trabajo/oferta-de-trabajo-de-dibujante-arquitectonico-senior-ingles-intermedio-medellin-en-medellin-7696063A898C33AA61373E686DCF3405#lc=ListOffers-Score3-16",
           "source": "Computrabajo",
           "country": "Colombia",
           "region": "latin_america",
@@ -567,7 +553,7 @@
         },
         {
           "title": "Diseñador Industrial creativo senior",
-          "url": "https://www.computrabajo.com.co/ofertas-de-trabajo/oferta-de-trabajo-de-disenador-industrial-creativo-senior-anexar-hoja-de-vida-y-portafolio-en-bogota-dc-4508BF7FED9B221C61373E686DCF3405#lc=ListOffers-Score3-11",
+          "url": "https://www.computrabajo.com.co/ofertas-de-trabajo/oferta-de-trabajo-de-disenador-industrial-creativo-senior-anexar-hoja-de-vida-y-portafolio-en-bogota-dc-4508BF7FED9B221C61373E686DCF3405#lc=ListOffers-Score3-15",
           "source": "Computrabajo",
           "country": "Colombia",
           "region": "latin_america",
@@ -595,7 +581,7 @@
         },
         {
           "title": "Dibujante Modelado 3d",
-          "url": "https://www.computrabajo.com.mx/ofertas-de-trabajo/oferta-de-trabajo-de-dibujante-modelado-3d-en-miguel-hidalgo-AE44C1F323ACD5FB61373E686DCF3405#lc=ListOffers-Score3-5",
+          "url": "https://www.computrabajo.com.mx/ofertas-de-trabajo/oferta-de-trabajo-de-dibujante-modelado-3d-en-miguel-hidalgo-AE44C1F323ACD5FB61373E686DCF3405#lc=ListOffers-Score3-6",
           "source": "Computrabajo",
           "country": "Mexico",
           "region": "latin_america",
@@ -622,8 +608,22 @@
           ]
         },
         {
+          "title": "Diseñador Industrial Hotelería",
+          "url": "https://www.computrabajo.com.mx/ofertas-de-trabajo/oferta-de-trabajo-de-disenador-industrial-hoteleria-en-benito-juarez-F10C66C794E4F7AA61373E686DCF3405#lc=ListOffers-Score3-4",
+          "source": "Computrabajo",
+          "country": "Mexico",
+          "region": "latin_america",
+          "description": "Palace Resorts - Juárez, Quintana",
+          "workplace": "",
+          "posted_at": "",
+          "score": 2,
+          "specialties": [
+            "cad_designer"
+          ]
+        },
+        {
           "title": "Ingeniero Mecánico Dibujante",
-          "url": "https://www.computrabajo.com.mx/ofertas-de-trabajo/oferta-de-trabajo-de-ingeniero-mecanico-dibujante-modelador-autocad-en-tlalnepantla-de-baz-8B525AB213A7C0C161373E686DCF3405#lc=ListOffers-Score3-10",
+          "url": "https://www.computrabajo.com.mx/ofertas-de-trabajo/oferta-de-trabajo-de-ingeniero-mecanico-dibujante-modelador-autocad-en-tlalnepantla-de-baz-8B525AB213A7C0C161373E686DCF3405#lc=ListOffers-Score3-13",
           "source": "Computrabajo",
           "country": "Mexico",
           "region": "latin_america",
@@ -637,7 +637,7 @@
         },
         {
           "title": "Diseñador 3D – Rhino e Impresión 3D",
-          "url": "https://www.computrabajo.com.mx/ofertas-de-trabajo/oferta-de-trabajo-de-disenador-3d-rhino-e-impresion-3d-en-leon-37AE85529C852ACA61373E686DCF3405#lc=ListOffers-Score3-12",
+          "url": "https://www.computrabajo.com.mx/ofertas-de-trabajo/oferta-de-trabajo-de-disenador-3d-rhino-e-impresion-3d-en-leon-37AE85529C852ACA61373E686DCF3405#lc=ListOffers-Score3-15",
           "source": "Computrabajo",
           "country": "Mexico",
           "region": "latin_america",
@@ -650,36 +650,8 @@
           ]
         },
         {
-          "title": "Diseñador Industrial Hotelería",
-          "url": "https://www.computrabajo.com.mx/ofertas-de-trabajo/oferta-de-trabajo-de-disenador-industrial-hoteleria-en-benito-juarez-9C0FBDB3500E8A5C61373E686DCF3405#lc=ListOffers-Score3-14",
-          "source": "Computrabajo",
-          "country": "Mexico",
-          "region": "latin_america",
-          "description": "Palace Resorts - Juárez, Quintana",
-          "workplace": "",
-          "posted_at": "",
-          "score": 2,
-          "specialties": [
-            "cad_designer"
-          ]
-        },
-        {
           "title": "Diseñador Industrial de Productos para Eventos",
-          "url": "https://www.computrabajo.com.mx/ofertas-de-trabajo/oferta-de-trabajo-de-disenador-industrial-de-productos-para-eventos-en-benito-juarez-00433789C384321461373E686DCF3405#lc=ListOffers-Score3-15",
-          "source": "Computrabajo",
-          "country": "Mexico",
-          "region": "latin_america",
-          "description": "Palace Resorts - Juárez, Quintana",
-          "workplace": "",
-          "posted_at": "",
-          "score": 2,
-          "specialties": [
-            "cad_designer"
-          ]
-        },
-        {
-          "title": "Diseñador Industrial Hotelería",
-          "url": "https://www.computrabajo.com.mx/ofertas-de-trabajo/oferta-de-trabajo-de-disenador-industrial-hoteleria-en-benito-juarez-F10C66C794E4F7AA61373E686DCF3405#lc=ListOffers-Score3-17",
+          "url": "https://www.computrabajo.com.mx/ofertas-de-trabajo/oferta-de-trabajo-de-disenador-industrial-de-productos-para-eventos-en-benito-juarez-00433789C384321461373E686DCF3405#lc=ListOffers-Score3-17",
           "source": "Computrabajo",
           "country": "Mexico",
           "region": "latin_america",
@@ -693,7 +665,7 @@
         },
         {
           "title": "Diseñador 3D – Rhino e Impresión 3D",
-          "url": "https://www.computrabajo.com.mx/ofertas-de-trabajo/oferta-de-trabajo-de-disenador-3d-rhino-e-impresion-3d-en-leon-37AE85529C852ACA61373E686DCF3405#lc=ListOffers-Score4-1",
+          "url": "https://www.computrabajo.com.mx/ofertas-de-trabajo/oferta-de-trabajo-de-disenador-3d-rhino-e-impresion-3d-en-leon-37AE85529C852ACA61373E686DCF3405#lc=ListOffers-Score4-2",
           "source": "Computrabajo",
           "country": "Mexico",
           "region": "latin_america",
@@ -706,12 +678,12 @@
           ]
         },
         {
-          "title": "Diseñador Industrial Jr",
-          "url": "https://www.computrabajo.com.mx/ofertas-de-trabajo/oferta-de-trabajo-de-disenador-industrial-jr-stands-y-expos-en-naucalpan-de-juarez-097207A8EFFE0EDE61373E686DCF3405#lc=ListOffers-Score3-18",
+          "title": "Diseñador Industrial",
+          "url": "https://www.computrabajo.com.mx/ofertas-de-trabajo/oferta-de-trabajo-de-disenador-industrial-disponibilidad-de-horario-en-san-pedro-tlaquepaque-95386DF63175C61B61373E686DCF3405#lc=ListOffers-Score3-13",
           "source": "Computrabajo",
           "country": "Mexico",
           "region": "latin_america",
-          "description": "EXPOALON - Juárez, Estado",
+          "description": " - Tlaquepaque, Jalisco",
           "workplace": "",
           "posted_at": "",
           "score": 2,
@@ -721,7 +693,7 @@
         },
         {
           "title": "Dibujante proyectista industrial Junior",
-          "url": "https://www.computrabajo.com.ar/ofertas-de-trabajo/oferta-de-trabajo-de-dibujante-proyectista-industrial-junior-en-berazategui-A79F9C8BBC7C680461373E686DCF3405#lc=ListOffers-Score3-6",
+          "url": "https://www.computrabajo.com.ar/ofertas-de-trabajo/oferta-de-trabajo-de-dibujante-proyectista-industrial-junior-en-berazategui-A79F9C8BBC7C680461373E686DCF3405#lc=ListOffers-Score3-7",
           "source": "Computrabajo",
           "country": "Argentina",
           "region": "latin_america",
@@ -735,7 +707,7 @@
         },
         {
           "title": "Proyectista Jr/ Dibujante Técnico HVAC. Avellaneda, Gba",
-          "url": "https://www.computrabajo.com.ar/ofertas-de-trabajo/oferta-de-trabajo-de-proyectista-jr-dibujante-tecnico-hvac-avellaneda-gba-en-avellaneda-3B07E29AC2B6037661373E686DCF3405#lc=ListOffers-Score3-8",
+          "url": "https://www.computrabajo.com.ar/ofertas-de-trabajo/oferta-de-trabajo-de-proyectista-jr-dibujante-tecnico-hvac-avellaneda-gba-en-avellaneda-3B07E29AC2B6037661373E686DCF3405#lc=ListOffers-Score3-9",
           "source": "Computrabajo",
           "country": "Argentina",
           "region": "latin_america",
@@ -763,7 +735,7 @@
         },
         {
           "title": "Dibujante Proyectista",
-          "url": "https://www.computrabajo.com.ar/ofertas-de-trabajo/oferta-de-trabajo-de-dibujante-proyectista-zona-platanos-en-platanos-56CC2EF86E9F63CC61373E686DCF3405#lc=ListOffers-Score0-11",
+          "url": "https://www.computrabajo.com.ar/ofertas-de-trabajo/oferta-de-trabajo-de-dibujante-proyectista-zona-platanos-en-platanos-56CC2EF86E9F63CC61373E686DCF3405#lc=ListOffers-Score0-9",
           "source": "Computrabajo",
           "country": "Argentina",
           "region": "latin_america",
@@ -777,7 +749,7 @@
         },
         {
           "title": "Dibujante técnico",
-          "url": "https://www.computrabajo.com.ar/ofertas-de-trabajo/oferta-de-trabajo-de-dibujante-tecnico-en-lujan-de-cuyo-B889F69C1DBF9CB461373E686DCF3405#lc=ListOffers-Score0-12",
+          "url": "https://www.computrabajo.com.ar/ofertas-de-trabajo/oferta-de-trabajo-de-dibujante-tecnico-en-lujan-de-cuyo-B889F69C1DBF9CB461373E686DCF3405#lc=ListOffers-Score0-11",
           "source": "Computrabajo",
           "country": "Argentina",
           "region": "latin_america",
@@ -790,22 +762,8 @@
           ]
         },
         {
-          "title": "Dibujante Tecnico",
-          "url": "https://www.computrabajo.com.ar/ofertas-de-trabajo/oferta-de-trabajo-de-dibujante-tecnico-en-neuquen-3DB1B8709F1C878861373E686DCF3405#lc=ListOffers-Score0-14",
-          "source": "Computrabajo",
-          "country": "Argentina",
-          "region": "latin_america",
-          "description": "MX4 SRL - Neuquen, Neuquén",
-          "workplace": "",
-          "posted_at": "",
-          "score": 2,
-          "specialties": [
-            "cad_designer"
-          ]
-        },
-        {
           "title": "Dibujante de planos",
-          "url": "https://www.computrabajo.com.ar/ofertas-de-trabajo/oferta-de-trabajo-de-dibujante-de-planos-dibujante-autocad-en-neuquen-7A7235A8BC88B39B61373E686DCF3405#lc=ListOffers-Score0-15",
+          "url": "https://www.computrabajo.com.ar/ofertas-de-trabajo/oferta-de-trabajo-de-dibujante-de-planos-dibujante-autocad-en-neuquen-7A7235A8BC88B39B61373E686DCF3405#lc=ListOffers-Score0-13",
           "source": "Computrabajo",
           "country": "Argentina",
           "region": "latin_america",
@@ -819,7 +777,7 @@
         },
         {
           "title": "Dibujante Proyectista con conocimiento de Piping",
-          "url": "https://www.computrabajo.com.ar/ofertas-de-trabajo/oferta-de-trabajo-de-dibujante-proyectista-con-conocimiento-de-piping-full-time-en-quilmes-55C5AADCE66C0EE161373E686DCF3405#lc=ListOffers-Score0-17",
+          "url": "https://www.computrabajo.com.ar/ofertas-de-trabajo/oferta-de-trabajo-de-dibujante-proyectista-con-conocimiento-de-piping-full-time-en-quilmes-55C5AADCE66C0EE161373E686DCF3405#lc=ListOffers-Score0-15",
           "source": "Computrabajo",
           "country": "Argentina",
           "region": "latin_america",
@@ -833,7 +791,7 @@
         },
         {
           "title": "Proyectista Jr/ Dibujante Técnico HVAC. Avellaneda, Gba",
-          "url": "https://www.computrabajo.com.ar/ofertas-de-trabajo/oferta-de-trabajo-de-proyectista-jr-dibujante-tecnico-hvac-avellaneda-gba-en-avellaneda-3B07E29AC2B6037661373E686DCF3405#lc=ListOffers-Score0-18",
+          "url": "https://www.computrabajo.com.ar/ofertas-de-trabajo/oferta-de-trabajo-de-proyectista-jr-dibujante-tecnico-hvac-avellaneda-gba-en-avellaneda-3B07E29AC2B6037661373E686DCF3405#lc=ListOffers-Score0-16",
           "source": "Computrabajo",
           "country": "Argentina",
           "region": "latin_america",
@@ -847,7 +805,7 @@
         },
         {
           "title": "Dibujante Cadista 3D especializado en piping",
-          "url": "https://www.computrabajo.com.ar/ofertas-de-trabajo/oferta-de-trabajo-de-dibujante-cadista-3d-especializado-en-piping-en-quilmes-D4C13BCD3F86F37B61373E686DCF3405#lc=ListOffers-Score0-19",
+          "url": "https://www.computrabajo.com.ar/ofertas-de-trabajo/oferta-de-trabajo-de-dibujante-cadista-3d-especializado-en-piping-en-quilmes-D4C13BCD3F86F37B61373E686DCF3405#lc=ListOffers-Score0-17",
           "source": "Computrabajo",
           "country": "Argentina",
           "region": "latin_america",
@@ -860,8 +818,22 @@
           ]
         },
         {
+          "title": "diseñador industrial y o grafico",
+          "url": "https://www.computrabajo.com.ar/ofertas-de-trabajo/oferta-de-trabajo-de-disenador-industrial-y-o-grafico-en-santa-fe-C13DFB6272B095BF61373E686DCF3405#lc=ListOffers-Score0-19",
+          "source": "Computrabajo",
+          "country": "Argentina",
+          "region": "latin_america",
+          "description": "PACKING BOX S. A. - Fe, Santa",
+          "workplace": "",
+          "posted_at": "",
+          "score": 2,
+          "specialties": [
+            "cad_designer"
+          ]
+        },
+        {
           "title": "Ingeniero Mecanico o Biomedico / Diseño de Implantes Ortopédicos y Dispositivos Médicos",
-          "url": "https://www.computrabajo.com.co/ofertas-de-trabajo/oferta-de-trabajo-de-ingeniero-mecanico-o-biomedico-diseno-de-implantes-ortopedicos-y-dispositivos-medicos-en-bogota-dc-19855DA74F3C568861373E686DCF3405#lc=ListOffers-Score3-4",
+          "url": "https://www.computrabajo.com.co/ofertas-de-trabajo/oferta-de-trabajo-de-ingeniero-mecanico-o-biomedico-diseno-de-implantes-ortopedicos-y-dispositivos-medicos-en-bogota-dc-19855DA74F3C568861373E686DCF3405#lc=ListOffers-Score3-5",
           "source": "Computrabajo",
           "country": "Colombia",
           "region": "latin_america",
@@ -875,11 +847,39 @@
         },
         {
           "title": "Dibujante o delineante de tuberías.",
-          "url": "https://www.computrabajo.com.co/ofertas-de-trabajo/oferta-de-trabajo-de-dibujante-o-delineante-de-tuberias-en-medellin-2BE613474BAF5ED061373E686DCF3405#lc=ListOffers-Score3-3",
+          "url": "https://www.computrabajo.com.co/ofertas-de-trabajo/oferta-de-trabajo-de-dibujante-o-delineante-de-tuberias-en-medellin-2BE613474BAF5ED061373E686DCF3405#lc=ListOffers-Score3-7",
           "source": "Computrabajo",
           "country": "Colombia",
           "region": "latin_america",
           "description": " - Medellín, Antioquia",
+          "workplace": "",
+          "posted_at": "",
+          "score": 2,
+          "specialties": [
+            "cad_designer"
+          ]
+        },
+        {
+          "title": "Dibujante de Controles y Automatización, Medellín",
+          "url": "https://www.computrabajo.com.co/ofertas-de-trabajo/oferta-de-trabajo-de-dibujante-de-controles-y-automatizacion-medellin-en-medellin-28425AE7265DB4C661373E686DCF3405#lc=ListOffers-Score3-15",
+          "source": "Computrabajo",
+          "country": "Colombia",
+          "region": "latin_america",
+          "description": " - Automatización, Medellín",
+          "workplace": "",
+          "posted_at": "",
+          "score": 2,
+          "specialties": [
+            "cad_designer"
+          ]
+        },
+        {
+          "title": "Ingeniero Mecanico – Diseño Transformadores",
+          "url": "https://www.computrabajo.com.co/ofertas-de-trabajo/oferta-de-trabajo-de-ingeniero-mecanico-diseno-transformadores-en-funza-6027049B194E636A61373E686DCF3405#lc=ListOffers-Score3-19",
+          "source": "Computrabajo",
+          "country": "Colombia",
+          "region": "latin_america",
+          "description": "Electricos ingenieria y servicios EIS SAS - Funza, Cundinamarca",
           "workplace": "",
           "posted_at": "",
           "score": 2,
@@ -902,50 +902,8 @@
           ]
         },
         {
-          "title": "Ingeniero Mecanico – Diseño Transformadores",
-          "url": "https://www.computrabajo.com.co/ofertas-de-trabajo/oferta-de-trabajo-de-ingeniero-mecanico-diseno-transformadores-en-funza-6027049B194E636A61373E686DCF3405#lc=ListOffers-Score3-15",
-          "source": "Computrabajo",
-          "country": "Colombia",
-          "region": "latin_america",
-          "description": "Electricos ingenieria y servicios EIS SAS - Funza, Cundinamarca",
-          "workplace": "",
-          "posted_at": "",
-          "score": 2,
-          "specialties": [
-            "cad_designer"
-          ]
-        },
-        {
-          "title": "Ingeniero de diseño con manejo de Autodesk Inventor",
-          "url": "https://www.computrabajo.com.co/ofertas-de-trabajo/oferta-de-trabajo-de-ingeniero-de-diseno-con-manejo-de-autodesk-inventor-bogota-en-bogota-dc-518B0B8B488DDCE661373E686DCF3405#lc=ListOffers-Score3-16",
-          "source": "Computrabajo",
-          "country": "Colombia",
-          "region": "latin_america",
-          "description": "",
-          "workplace": "",
-          "posted_at": "",
-          "score": 2,
-          "specialties": [
-            "cad_designer"
-          ]
-        },
-        {
-          "title": "Dibujante de Controles y Automatización, Medellín",
-          "url": "https://www.computrabajo.com.co/ofertas-de-trabajo/oferta-de-trabajo-de-dibujante-de-controles-y-automatizacion-medellin-en-medellin-28425AE7265DB4C661373E686DCF3405#lc=ListOffers-Score3-8",
-          "source": "Computrabajo",
-          "country": "Colombia",
-          "region": "latin_america",
-          "description": " - Automatización, Medellín",
-          "workplace": "",
-          "posted_at": "",
-          "score": 2,
-          "specialties": [
-            "cad_designer"
-          ]
-        },
-        {
           "title": "Diseñador Junior, con manejo de Autodesk Inventor  Sector Metalmecanica",
-          "url": "https://www.computrabajo.com.co/ofertas-de-trabajo/oferta-de-trabajo-de-disenador-junior-con-manejo-de-autodesk-inventor-sector-metalmecanica-fontibon-barrio-charco-en-bogota-dc-D1AD2428311771A061373E686DCF3405#lc=ListOffers-Score3-10",
+          "url": "https://www.computrabajo.com.co/ofertas-de-trabajo/oferta-de-trabajo-de-disenador-junior-con-manejo-de-autodesk-inventor-sector-metalmecanica-fontibon-barrio-charco-en-bogota-dc-D1AD2428311771A061373E686DCF3405#lc=ListOffers-Score3-14",
           "source": "Computrabajo",
           "country": "Colombia",
           "region": "latin_america",
@@ -972,40 +930,26 @@
           ]
         },
         {
+          "title": "Projetista 3DProjetista 3 D - Cenografia - Mobiliario - Display - metro Santanta",
+          "url": "https://www.catho.com.br/vagas/projetista-3dprojetista-3-d-cenografia-mobiliario-display-metro-santanta/39554350",
+          "source": "Catho",
+          "country": "Brazil",
+          "region": "latin_america",
+          "description": "Empresa Confidencial - São Paulo",
+          "workplace": "",
+          "posted_at": "",
+          "score": 2,
+          "specialties": [
+            "cad_designer"
+          ]
+        },
+        {
           "title": "Vendedor Projetista - Móveis Planejados",
           "url": "https://www.catho.com.br/vagas/vendedor-projetista-moveis-planejados/39507719",
           "source": "Catho",
           "country": "Brazil",
           "region": "latin_america",
           "description": "OMMA PLANEJADOS - São Paulo",
-          "workplace": "",
-          "posted_at": "",
-          "score": 2,
-          "specialties": [
-            "cad_designer"
-          ]
-        },
-        {
-          "title": "Projetista de Produto",
-          "url": "https://www.catho.com.br/vagas/projetista-de-produto/39490377",
-          "source": "Catho",
-          "country": "Brazil",
-          "region": "latin_america",
-          "description": "Empresa Confidencial - Jandira",
-          "workplace": "",
-          "posted_at": "",
-          "score": 2,
-          "specialties": [
-            "cad_designer"
-          ]
-        },
-        {
-          "title": "Projetista bim",
-          "url": "https://www.catho.com.br/vagas/projetista-bim/39489736",
-          "source": "Catho",
-          "country": "Brazil",
-          "region": "latin_america",
-          "description": "ENGEMON - Santana de Parnaíba",
           "workplace": "",
           "posted_at": "",
           "score": 2,
@@ -1070,6 +1014,20 @@
           ]
         },
         {
+          "title": "Mechanical Design Engineer Required – Rubber Weight Plate & Compression Mold Design (LUXOR 5 KG)",
+          "url": "https://www.cadcrowd.com/job/12310-mechanical-design-engineer-required-rubber",
+          "source": "CadCrowd",
+          "country": "Egypt",
+          "region": "other",
+          "description": "### Project Overview\r\n\r\nWe are an Egyptian industrial manufacturing company (TADWEER / LUXOR) looking for an experienced Mechanical Design Engineer specializing in rubber product engineering and rubber compression mold design.\r\n\r\nWe are developing a premium 5 KG rubber weight plate for the fitness i... | Skills: Industrial Design Services, Product Engineering Services, Mechanical Design Services",
+          "workplace": "Remote",
+          "posted_at": "2026-12-04",
+          "score": 2,
+          "specialties": [
+            "cad_designer"
+          ]
+        },
+        {
           "title": "House plan",
           "url": "https://www.cadcrowd.com/job/12225-house-plan",
           "source": "CadCrowd",
@@ -1077,7 +1035,7 @@
           "region": "us_canada_europe",
           "description": "I looking for freelancer to draw a set of plans for this house plus a partial plan that would be an option to change the plan and show a craft room on the right side of the house. It would be a 12x20 additional room. It would remove  accessed through the master closet to the laundry room. It would r... | Skills: Home Design, Architectural Drawing Services, 2D Drawings and Floor Plans, 2D CAD Design Services",
           "workplace": "Remote",
-          "posted_at": "2026-12-04",
+          "posted_at": "2026-12-05",
           "score": 2,
           "specialties": [
             "cad_designer"
@@ -1105,7 +1063,7 @@
           "region": "other",
           "description": "Hello, we are an organic farm in Oman.\r\n\r\nWe have a hand pushed flame weeder that we would like to convert to a tractor mounted flame weeder.\r\n\r\nWould it be possible for you to design this for us?\r\n\r\nThe design and drawings should be very easy for any local fabricator to make.\r\n\r\nIt's important that... | Skills: Mechanical CAD Design, Machine Design, Mechanical Engineering, Mechanical Design Services",
           "workplace": "Remote",
-          "posted_at": "2026-12-03",
+          "posted_at": "2026-12-04",
           "score": 2,
           "specialties": [
             "cad_designer"
@@ -1152,27 +1110,13 @@
           "specialties": [
             "cad_designer"
           ]
-        },
-        {
-          "title": "Mechanical Engineer for CNC-Machined Product Development",
-          "url": "https://www.cadcrowd.com/job/10390-mechanical-engineer-for-cnc-machined-product",
-          "source": "CadCrowd",
-          "country": "United States",
-          "region": "us_canada_europe",
-          "description": "RealBlanks is seeking an experienced mechanical design engineer to develop a precision-machined product from an initial concept through production-ready files.\r\n\r\nThe project requires functional mechanical design, accurate 3D parts and assemblies, and fully dimensioned 2D manufacturing drawings. The... | Skills: Product Engineering Services, Mechanical Design Services, Machine Design, CNC Programming, Mechanical Engineering",
-          "workplace": "Remote",
-          "posted_at": "2026-12-03",
-          "score": 2,
-          "specialties": [
-            "cad_designer"
-          ]
         }
       ]
     },
     {
       "slug": "developer",
       "label": "Developer / Programmer",
-      "job_count": 32,
+      "job_count": 35,
       "jobs": [
         {
           "title": "Graphic Programmer, Render Developer",
@@ -1190,16 +1134,17 @@
           ]
         },
         {
-          "title": "Sr Software Engineer (Python/AWS)",
-          "url": "https://www.disneycareers.com/en/job/santa-monica/sr-software-engineer-python-aws/391/104103860496",
-          "source": "Disney",
-          "country": "Santa Monica,  California",
-          "region": "other",
-          "description": "Disney Entertainment and ESPN Product & Technology | Santa Monica,  California",
-          "workplace": "On-site",
-          "posted_at": "",
-          "score": 6,
+          "title": "Meeple Corp is hiring a Senior Unity Game Programmer to work from Bath, UK or GMT ± 2",
+          "url": "https://www.workwithindies.com/careers/meeple-corp-senior-unity-game-programmer",
+          "source": "WorkWithIndies",
+          "country": "Uk",
+          "region": "us_canada_europe",
+          "description": "Meeple Corp is seeking a Senior Unity Game Programmer to join our team and help bring popular, best-selling tabletop games to major digital platforms. Tags: [Programming] [Full Time]",
+          "workplace": "",
+          "posted_at": "2026-12-04",
+          "score": 5,
           "specialties": [
+            "game_dev",
             "developer"
           ]
         },
@@ -1234,17 +1179,16 @@
           ]
         },
         {
-          "title": "SHROOMYCHRIST is hiring a Game Programmer (Godot) to work from Anywhere",
-          "url": "https://www.workwithindies.com/careers/shroomychrist-game-programmer-godot",
-          "source": "WorkWithIndies",
-          "country": "Remote",
-          "region": "remote",
-          "description": "I'm looking for a C# programmer experienced with Godot to assist with a gothic horror JRPG roguelike dungeon crawler. Tags: [Programming] [Contract]",
-          "workplace": "",
-          "posted_at": "2026-11-28",
+          "title": "Lead Software Engineer (React)",
+          "url": "https://www.disneycareers.com/en/job/buenos-aires/lead-software-engineer-react/391/102476349056",
+          "source": "Disney",
+          "country": "Buenos Aires,  Argentina",
+          "region": "latin_america",
+          "description": "The Walt Disney Company (Corporate) | Buenos Aires,  Argentina",
+          "workplace": "On-site",
+          "posted_at": "",
           "score": 4,
           "specialties": [
-            "game_dev",
             "developer"
           ]
         },
@@ -1364,12 +1308,124 @@
         },
         {
           "title": "Programador CNC Sr",
-          "url": "https://www.computrabajo.com.ar/ofertas-de-trabajo/oferta-de-trabajo-de-programador-cnc-sr-tornos-de-cabezal-fijo-y-movil-tipo-suizo-en-quilmes-942221207CA0253261373E686DCF3405#lc=ListOffers-Score3-7",
+          "url": "https://www.computrabajo.com.ar/ofertas-de-trabajo/oferta-de-trabajo-de-programador-cnc-sr-tornos-de-cabezal-fijo-y-movil-tipo-suizo-en-quilmes-942221207CA0253261373E686DCF3405#lc=ListOffers-Score3-8",
           "source": "Computrabajo",
           "country": "Argentina",
           "region": "latin_america",
           "description": "Pariani SA - Quilmes, Buenos",
           "workplace": "",
+          "posted_at": "",
+          "score": 2,
+          "specialties": [
+            "developer"
+          ]
+        },
+        {
+          "title": "Lead Software Engineer (EPM)",
+          "url": "https://www.disneycareers.com/en/job/buenos-aires/lead-software-engineer-epm/391/103431221936",
+          "source": "Disney",
+          "country": "Buenos Aires,  Argentina",
+          "region": "latin_america",
+          "description": "The Walt Disney Company (Corporate) | Buenos Aires,  Argentina",
+          "workplace": "On-site",
+          "posted_at": "",
+          "score": 2,
+          "specialties": [
+            "developer"
+          ]
+        },
+        {
+          "title": "Lead Software Engineer (ERP/EPM)",
+          "url": "https://www.disneycareers.com/en/job/buenos-aires/lead-software-engineer-erp-epm/391/102476349040",
+          "source": "Disney",
+          "country": "Buenos Aires,  Argentina",
+          "region": "latin_america",
+          "description": "The Walt Disney Company (Corporate) | Buenos Aires,  Argentina",
+          "workplace": "On-site",
+          "posted_at": "",
+          "score": 2,
+          "specialties": [
+            "developer"
+          ]
+        },
+        {
+          "title": "Sr. Data Engineer",
+          "url": "https://www.disneycareers.com/en/job/buenos-aires/sr-data-engineer/391/102463419408",
+          "source": "Disney",
+          "country": "Buenos Aires,  Argentina",
+          "region": "latin_america",
+          "description": "The Walt Disney Company (Corporate) | Buenos Aires,  Argentina",
+          "workplace": "On-site",
+          "posted_at": "",
+          "score": 2,
+          "specialties": [
+            "developer"
+          ]
+        },
+        {
+          "title": "Software Engineer II",
+          "url": "https://www.disneycareers.com/en/job/glendale/software-engineer-ii/391/104179961200",
+          "source": "Disney",
+          "country": "Glendale,  California / New York,  New York / Seattle,  Washington",
+          "region": "other",
+          "description": "Disney Entertainment and ESPN Product & Technology | Glendale,  California / New York,  New York / Seattle,  Washington",
+          "workplace": "On-site",
+          "posted_at": "",
+          "score": 2,
+          "specialties": [
+            "developer"
+          ]
+        },
+        {
+          "title": "Software Engineer II",
+          "url": "https://www.disneycareers.com/en/job/glendale/software-engineer-ii/391/104179958352",
+          "source": "Disney",
+          "country": "Glendale,  California / New York,  New York / Seattle,  Washington",
+          "region": "other",
+          "description": "Disney Entertainment and ESPN Product & Technology | Glendale,  California / New York,  New York / Seattle,  Washington",
+          "workplace": "On-site",
+          "posted_at": "",
+          "score": 2,
+          "specialties": [
+            "developer"
+          ]
+        },
+        {
+          "title": "Sr Software Engineer",
+          "url": "https://www.disneycareers.com/en/job/glendale/sr-software-engineer/391/103169129872",
+          "source": "Disney",
+          "country": "Glendale,  California",
+          "region": "other",
+          "description": "Disney Experiences | Glendale,  California",
+          "workplace": "On-site",
+          "posted_at": "",
+          "score": 2,
+          "specialties": [
+            "developer"
+          ]
+        },
+        {
+          "title": "Software Engineer II",
+          "url": "https://www.disneycareers.com/en/job/glendale/software-engineer-ii/391/104175088192",
+          "source": "Disney",
+          "country": "Glendale,  California",
+          "region": "other",
+          "description": "Disney Entertainment and ESPN Product & Technology | Glendale,  California",
+          "workplace": "On-site",
+          "posted_at": "",
+          "score": 2,
+          "specialties": [
+            "developer"
+          ]
+        },
+        {
+          "title": "Sr Data Engineer I",
+          "url": "https://www.disneycareers.com/en/job/bengaluru/sr-data-engineer-i/391/104171438608",
+          "source": "Disney",
+          "country": "Bengaluru,  India",
+          "region": "other",
+          "description": "Disney Entertainment and ESPN Product & Technology | Bengaluru,  India",
+          "workplace": "On-site",
           "posted_at": "",
           "score": 2,
           "specialties": [
@@ -1433,54 +1489,12 @@
           ]
         },
         {
-          "title": "Lead Software Engineer (EPM)",
-          "url": "https://www.disneycareers.com/en/job/buenos-aires/lead-software-engineer-epm/391/103431221936",
-          "source": "Disney",
-          "country": "Buenos Aires,  Argentina",
-          "region": "latin_america",
-          "description": "The Walt Disney Company (Corporate) | Buenos Aires,  Argentina",
-          "workplace": "On-site",
-          "posted_at": "",
-          "score": 2,
-          "specialties": [
-            "developer"
-          ]
-        },
-        {
           "title": "Sr. Software Engineer (EPM)",
           "url": "https://www.disneycareers.com/en/job/buenos-aires/sr-software-engineer-epm/391/103431212448",
           "source": "Disney",
           "country": "Buenos Aires,  Argentina",
           "region": "latin_america",
           "description": "The Walt Disney Company (Corporate) | Buenos Aires,  Argentina",
-          "workplace": "On-site",
-          "posted_at": "",
-          "score": 2,
-          "specialties": [
-            "developer"
-          ]
-        },
-        {
-          "title": "Product Software Engineer II",
-          "url": "https://www.disneycareers.com/en/job/new-york/product-software-engineer-ii/391/104099788416",
-          "source": "Disney",
-          "country": "New York,  New York",
-          "region": "other",
-          "description": "Disney Entertainment and ESPN Product & Technology | New York,  New York",
-          "workplace": "On-site",
-          "posted_at": "",
-          "score": 2,
-          "specialties": [
-            "developer"
-          ]
-        },
-        {
-          "title": "Staff Software Engineer",
-          "url": "https://www.disneycareers.com/en/job/bengaluru/staff-software-engineer/391/104120152384",
-          "source": "Disney",
-          "country": "Bengaluru,  India",
-          "region": "other",
-          "description": "Disney Entertainment and ESPN Product & Technology | Bengaluru,  India",
           "workplace": "On-site",
           "posted_at": "",
           "score": 2,
@@ -1537,34 +1551,6 @@
           "country": "Bengaluru,  India",
           "region": "other",
           "description": "Disney Entertainment and ESPN Product & Technology | Bengaluru,  India",
-          "workplace": "On-site",
-          "posted_at": "",
-          "score": 2,
-          "specialties": [
-            "developer"
-          ]
-        },
-        {
-          "title": "Sr Software Engineer I",
-          "url": "https://www.disneycareers.com/en/job/bengaluru/sr-software-engineer-i/391/103325371648",
-          "source": "Disney",
-          "country": "Bengaluru,  India",
-          "region": "other",
-          "description": "The Walt Disney Company (Corporate) | Bengaluru,  India",
-          "workplace": "On-site",
-          "posted_at": "",
-          "score": 2,
-          "specialties": [
-            "developer"
-          ]
-        },
-        {
-          "title": "Principal Software Engineer",
-          "url": "https://www.disneycareers.com/en/job/glendale/principal-software-engineer/391/103689382336",
-          "source": "Disney",
-          "country": "Glendale,  California",
-          "region": "other",
-          "description": "Disney Experiences | Glendale,  California",
           "workplace": "On-site",
           "posted_at": "",
           "score": 2,
@@ -1650,6 +1636,21 @@
           ]
         },
         {
+          "title": "Meeple Corp is hiring a Senior Unity Game Programmer to work from Bath, UK or GMT ± 2",
+          "url": "https://www.workwithindies.com/careers/meeple-corp-senior-unity-game-programmer",
+          "source": "WorkWithIndies",
+          "country": "Uk",
+          "region": "us_canada_europe",
+          "description": "Meeple Corp is seeking a Senior Unity Game Programmer to join our team and help bring popular, best-selling tabletop games to major digital platforms. Tags: [Programming] [Full Time]",
+          "workplace": "",
+          "posted_at": "2026-12-04",
+          "score": 5,
+          "specialties": [
+            "game_dev",
+            "developer"
+          ]
+        },
+        {
           "title": "Senior Gameplay Programmer",
           "url": "https://www.workwithindies.com/careers/triband-senior-gameplay-programmer",
           "source": "Work With Indies",
@@ -1674,21 +1675,6 @@
           "workplace": "On-site",
           "posted_at": "",
           "score": 5,
-          "specialties": [
-            "game_dev",
-            "developer"
-          ]
-        },
-        {
-          "title": "SHROOMYCHRIST is hiring a Game Programmer (Godot) to work from Anywhere",
-          "url": "https://www.workwithindies.com/careers/shroomychrist-game-programmer-godot",
-          "source": "WorkWithIndies",
-          "country": "Remote",
-          "region": "remote",
-          "description": "I'm looking for a C# programmer experienced with Godot to assist with a gothic horror JRPG roguelike dungeon crawler. Tags: [Programming] [Contract]",
-          "workplace": "",
-          "posted_at": "2026-11-28",
-          "score": 4,
           "specialties": [
             "game_dev",
             "developer"
@@ -1952,24 +1938,8 @@
     {
       "slug": "3d_animator",
       "label": "3D Animator",
-      "job_count": 20,
+      "job_count": 18,
       "jobs": [
-        {
-          "title": "Production Assistant (Short Term Assignment)",
-          "url": "https://www.disneycareers.com/en/job/emeryville/production-assistant-short-term-assignment/391/104097689152",
-          "source": "Disney",
-          "country": "Emeryville,  California",
-          "region": "other",
-          "description": "Pixar Animation Studios | Emeryville,  California",
-          "workplace": "On-site",
-          "posted_at": "",
-          "score": 9,
-          "specialties": [
-            "3d_animator",
-            "production",
-            "video_production"
-          ]
-        },
         {
           "title": "PostHog is hiring for a position of Animator & Motion Graphics Designer in Remote",
           "url": "https://dribbble.com/jobs/312023-Animator-Motion-Graphics-Designer?source=feed",
@@ -2055,21 +2025,6 @@
           "score": 6,
           "specialties": [
             "3d_animator"
-          ]
-        },
-        {
-          "title": "Freemotion Studio is hiring Freemotion Studio hiring animation artists (Remote Job)",
-          "url": "https://remotegamejobs.com/jobs/freemotion-studio-freemotion-studio-hiring-animation-artists-remote-job",
-          "source": "Remote Game Jobs",
-          "country": "Remote",
-          "region": "remote",
-          "description": "Freemotion studio is hiring animation artists to collaborate on an in development multiplayer arena fighting game. The game style is a fusion between martial arts and magic. Gameplay is fluid, immersive and intentional",
-          "workplace": "",
-          "posted_at": "2026-11-27",
-          "score": 5,
-          "specialties": [
-            "3d_animator",
-            "compositor"
           ]
         },
         {
@@ -2245,33 +2200,226 @@
       ]
     },
     {
-      "slug": "production",
-      "label": "Production",
-      "job_count": 16,
+      "slug": "generalist",
+      "label": "Generalist",
+      "job_count": 14,
       "jobs": [
         {
-          "title": "Production Assistant (Short Term Assignment)",
-          "url": "https://www.disneycareers.com/en/job/emeryville/production-assistant-short-term-assignment/391/104097689152",
-          "source": "Disney",
-          "country": "Emeryville,  California",
-          "region": "other",
-          "description": "Pixar Animation Studios | Emeryville,  California",
-          "workplace": "On-site",
+          "title": "3D Generalist/ Art Lead",
+          "url": "https://mx.ingamejob.com/en/job/3d-generalist-art-lead",
+          "source": "InGameJob",
+          "country": "Mexico",
+          "region": "latin_america",
+          "description": "Grimoire Entertainment - Remote - Senior - Full time",
+          "workplace": "remote",
           "posted_at": "",
           "score": 9,
           "specialties": [
-            "3d_animator",
-            "production",
-            "video_production"
+            "generalist"
           ]
         },
         {
-          "title": "Production Coordinator",
-          "url": "https://www.disneycareers.com/en/job/bristol/production-coordinator/391/104094608704",
+          "title": "Generalist Technical Artist",
+          "url": "https://mx.ingamejob.com/en/job/generalist-technical-artist",
+          "source": "InGameJob",
+          "country": "Mexico",
+          "region": "latin_america",
+          "description": "WonderBrains Recruiting Agency - Remote - Senior - Full time",
+          "workplace": "remote",
+          "posted_at": "",
+          "score": 9,
+          "specialties": [
+            "technical_artist",
+            "generalist"
+          ]
+        },
+        {
+          "title": "[LONG-TERM] Technical Blender Artist for Mobile Game Advertising",
+          "url": "https://blenderartists.org/t/long-term-technical-blender-artist-for-mobile-game-advertising/1659499",
+          "source": "BlenderArtists Paid Jobs",
+          "country": "",
+          "region": "remote",
+          "description": "We’re looking for an experienced Blender Technical 3D Artist / Generalist for ongoing mobile game advertising production.\nThis is not primarily a modeling role. We need someone who is strong in rigid-body physics, destruction, object interactions, large-scene optimization and gameplay-style",
+          "workplace": "",
+          "posted_at": "2026-12-04",
+          "score": 8,
+          "specialties": [
+            "3d_modeler",
+            "vfx_fx",
+            "generalist"
+          ]
+        },
+        {
+          "title": "Generalist Technical Artist - Playable ads",
+          "url": "https://mx.ingamejob.com/en/job/generalist-playable-ads",
+          "source": "InGameJob",
+          "country": "Mexico",
+          "region": "latin_america",
+          "description": "WonderBrains Recruiting Agency - Remote - Middle - Full time",
+          "workplace": "remote",
+          "posted_at": "",
+          "score": 8,
+          "specialties": [
+            "technical_artist",
+            "generalist"
+          ]
+        },
+        {
+          "title": "Realtime Animation Generalist I - Disney Television Animation",
+          "url": "https://www.disneycareers.com/en/job/glendale/realtime-animation-generalist-i-disney-television-animation/391/103582780784",
           "source": "Disney",
-          "country": "Bristol,  Connecticut",
+          "country": "Glendale,  California",
           "region": "other",
-          "description": "ESPN | Bristol,  Connecticut",
+          "description": "Disney Television Animation | Glendale,  California",
+          "workplace": "On-site",
+          "posted_at": "",
+          "score": 7,
+          "specialties": [
+            "3d_animator",
+            "generalist"
+          ]
+        },
+        {
+          "title": "3D Generalist",
+          "url": "https://www.workwithindies.com/careers/lovingly-sourced-3d-generalist",
+          "source": "Work With Indies",
+          "country": "PT ± 3 hours",
+          "region": "other",
+          "description": "lovingly sourced | PT ± 3 hours",
+          "workplace": "On-site",
+          "posted_at": "",
+          "score": 7,
+          "specialties": [
+            "generalist"
+          ]
+        },
+        {
+          "title": "Artist Generalist 3D",
+          "url": "https://mx.ingamejob.com/en/job/artist-generalist-3d",
+          "source": "InGameJob",
+          "country": "Mexico",
+          "region": "latin_america",
+          "description": "Advant Studio - Remote - Middle - Full time",
+          "workplace": "remote",
+          "posted_at": "",
+          "score": 6,
+          "specialties": [
+            "generalist"
+          ]
+        },
+        {
+          "title": "Art Director (Generalist)",
+          "url": "https://mx.ingamejob.com/en/job/art-director-generalist",
+          "source": "InGameJob",
+          "country": "Mexico",
+          "region": "latin_america",
+          "description": "Renderer Studios - Remote - Full time",
+          "workplace": "remote",
+          "posted_at": "",
+          "score": 6,
+          "specialties": [
+            "generalist"
+          ]
+        },
+        {
+          "title": "3D Motion Designer/Generalist (Unreal Engine) - part-time",
+          "url": "https://mx.ingamejob.com/en/job/3d-motion-designergeneralist-unreal-engine-part-time",
+          "source": "InGameJob",
+          "country": "Mexico",
+          "region": "latin_america",
+          "description": "GameGears - Remote - Middle - Part time",
+          "workplace": "remote",
+          "posted_at": "",
+          "score": 6,
+          "specialties": [
+            "generalist"
+          ]
+        },
+        {
+          "title": "Animador 3D Generalista Ref 24 573",
+          "url": "https://www.imagecampus.edu.ar/busqueda/animador-3d-generalista-ref-24-573",
+          "source": "ImageCampus",
+          "country": "Argentina",
+          "region": "latin_america",
+          "description": "Estamos buscando animador 3D Generalista para un importante proyecto. Necesitamos a alguien con experiencia comprobable en modelado, texturizado, animación, render hiperrealista y conocimientos en simulaciones y dinámicas como agua, humo y fuego. Mandanos tu CV y algún link a trabajos! Modalidad:",
+          "workplace": "remote",
+          "posted_at": "",
+          "score": 4,
+          "specialties": [
+            "render",
+            "generalist"
+          ]
+        },
+        {
+          "title": "Lead 3D Artist",
+          "url": "https://mx.ingamejob.com/en/job/lead-3d-artist-25",
+          "source": "InGameJob",
+          "country": "Mexico",
+          "region": "latin_america",
+          "description": "Irismart Recruiting (Gamedev) - Remote - Senior - Full time",
+          "workplace": "remote",
+          "posted_at": "",
+          "score": 4,
+          "specialties": [
+            "generalist"
+          ]
+        },
+        {
+          "title": "Senior 3D Artist",
+          "url": "https://www.workwithindies.com/careers/grim-prophecy-senior-3d-artist",
+          "source": "Work With Indies",
+          "country": "GMT ± 4 hours",
+          "region": "other",
+          "description": "Grim Prophecy | GMT ± 4 hours",
+          "workplace": "On-site",
+          "posted_at": "",
+          "score": 3,
+          "specialties": [
+            "generalist"
+          ]
+        },
+        {
+          "title": "Senior 3D Artist",
+          "url": "https://www.workwithindies.com/careers/triband-senior-3d-artist",
+          "source": "Work With Indies",
+          "country": "Copenhagen, DK",
+          "region": "other",
+          "description": "Triband | Copenhagen, DK",
+          "workplace": "On-site",
+          "posted_at": "",
+          "score": 3,
+          "specialties": [
+            "generalist"
+          ]
+        },
+        {
+          "title": "Vehicle / Hard-Surface Concept & 3D Artist",
+          "url": "https://www.workwithindies.com/careers/mad-mabel-vehicle-hard-surface-concept-3d-artist",
+          "source": "Work With Indies",
+          "country": "CET ± 4 hours",
+          "region": "other",
+          "description": "Mad Mabel | CET ± 4 hours",
+          "workplace": "On-site",
+          "posted_at": "",
+          "score": 2,
+          "specialties": [
+            "generalist"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "production",
+      "label": "Production",
+      "job_count": 14,
+      "jobs": [
+        {
+          "title": "Production Coordinator",
+          "url": "https://www.disneycareers.com/en/job/charlotte/production-coordinator/391/103772521648",
+          "source": "Disney",
+          "country": "Charlotte,  North Carolina",
+          "region": "other",
+          "description": "ESPN | Charlotte,  North Carolina",
           "workplace": "On-site",
           "posted_at": "",
           "score": 5,
@@ -2460,220 +2608,13 @@
           "specialties": [
             "production"
           ]
-        },
-        {
-          "title": "Lead Technical Project Manager - Project Hire",
-          "url": "https://www.disneycareers.com/en/job/celebration/lead-technical-project-manager-project-hire/391/104106832032",
-          "source": "Disney",
-          "country": "Celebration,  Florida",
-          "region": "other",
-          "description": "Disney Experiences | Celebration,  Florida",
-          "workplace": "On-site",
-          "posted_at": "",
-          "score": 2,
-          "specialties": [
-            "production"
-          ]
-        }
-      ]
-    },
-    {
-      "slug": "generalist",
-      "label": "Generalist",
-      "job_count": 13,
-      "jobs": [
-        {
-          "title": "3D Generalist/ Art Lead",
-          "url": "https://mx.ingamejob.com/en/job/3d-generalist-art-lead",
-          "source": "InGameJob",
-          "country": "Mexico",
-          "region": "latin_america",
-          "description": "Grimoire Entertainment - Remote - Senior - Full time",
-          "workplace": "remote",
-          "posted_at": "",
-          "score": 9,
-          "specialties": [
-            "generalist"
-          ]
-        },
-        {
-          "title": "Generalist Technical Artist",
-          "url": "https://mx.ingamejob.com/en/job/generalist-technical-artist",
-          "source": "InGameJob",
-          "country": "Mexico",
-          "region": "latin_america",
-          "description": "WonderBrains Recruiting Agency - Remote - Senior - Full time",
-          "workplace": "remote",
-          "posted_at": "",
-          "score": 9,
-          "specialties": [
-            "technical_artist",
-            "generalist"
-          ]
-        },
-        {
-          "title": "Generalist Technical Artist - Playable ads",
-          "url": "https://mx.ingamejob.com/en/job/generalist-playable-ads",
-          "source": "InGameJob",
-          "country": "Mexico",
-          "region": "latin_america",
-          "description": "WonderBrains Recruiting Agency - Remote - Middle - Full time",
-          "workplace": "remote",
-          "posted_at": "",
-          "score": 8,
-          "specialties": [
-            "technical_artist",
-            "generalist"
-          ]
-        },
-        {
-          "title": "Realtime Animation Generalist I - Disney Television Animation",
-          "url": "https://www.disneycareers.com/en/job/glendale/realtime-animation-generalist-i-disney-television-animation/391/103582780784",
-          "source": "Disney",
-          "country": "Glendale,  California",
-          "region": "other",
-          "description": "Disney Television Animation | Glendale,  California",
-          "workplace": "On-site",
-          "posted_at": "",
-          "score": 7,
-          "specialties": [
-            "3d_animator",
-            "generalist"
-          ]
-        },
-        {
-          "title": "3D Generalist",
-          "url": "https://www.workwithindies.com/careers/lovingly-sourced-3d-generalist",
-          "source": "Work With Indies",
-          "country": "PT ± 3 hours",
-          "region": "other",
-          "description": "lovingly sourced | PT ± 3 hours",
-          "workplace": "On-site",
-          "posted_at": "",
-          "score": 7,
-          "specialties": [
-            "generalist"
-          ]
-        },
-        {
-          "title": "Artist Generalist 3D",
-          "url": "https://mx.ingamejob.com/en/job/artist-generalist-3d",
-          "source": "InGameJob",
-          "country": "Mexico",
-          "region": "latin_america",
-          "description": "Advant Studio - Remote - Middle - Full time",
-          "workplace": "remote",
-          "posted_at": "",
-          "score": 6,
-          "specialties": [
-            "generalist"
-          ]
-        },
-        {
-          "title": "Art Director (Generalist)",
-          "url": "https://mx.ingamejob.com/en/job/art-director-generalist",
-          "source": "InGameJob",
-          "country": "Mexico",
-          "region": "latin_america",
-          "description": "Renderer Studios - Remote - Full time",
-          "workplace": "remote",
-          "posted_at": "",
-          "score": 6,
-          "specialties": [
-            "generalist"
-          ]
-        },
-        {
-          "title": "3D Motion Designer/Generalist (Unreal Engine) - part-time",
-          "url": "https://mx.ingamejob.com/en/job/3d-motion-designergeneralist-unreal-engine-part-time",
-          "source": "InGameJob",
-          "country": "Mexico",
-          "region": "latin_america",
-          "description": "GameGears - Remote - Middle - Part time",
-          "workplace": "remote",
-          "posted_at": "",
-          "score": 6,
-          "specialties": [
-            "generalist"
-          ]
-        },
-        {
-          "title": "Animador 3D Generalista Ref 24 573",
-          "url": "https://www.imagecampus.edu.ar/busqueda/animador-3d-generalista-ref-24-573",
-          "source": "ImageCampus",
-          "country": "Argentina",
-          "region": "latin_america",
-          "description": "Estamos buscando animador 3D Generalista para un importante proyecto. Necesitamos a alguien con experiencia comprobable en modelado, texturizado, animación, render hiperrealista y conocimientos en simulaciones y dinámicas como agua, humo y fuego. Mandanos tu CV y algún link a trabajos! Modalidad:",
-          "workplace": "remote",
-          "posted_at": "",
-          "score": 4,
-          "specialties": [
-            "render",
-            "generalist"
-          ]
-        },
-        {
-          "title": "Lead 3D Artist",
-          "url": "https://mx.ingamejob.com/en/job/lead-3d-artist-25",
-          "source": "InGameJob",
-          "country": "Mexico",
-          "region": "latin_america",
-          "description": "Irismart Recruiting (Gamedev) - Remote - Senior - Full time",
-          "workplace": "remote",
-          "posted_at": "",
-          "score": 4,
-          "specialties": [
-            "generalist"
-          ]
-        },
-        {
-          "title": "Senior 3D Artist",
-          "url": "https://www.workwithindies.com/careers/grim-prophecy-senior-3d-artist",
-          "source": "Work With Indies",
-          "country": "GMT ± 4 hours",
-          "region": "other",
-          "description": "Grim Prophecy | GMT ± 4 hours",
-          "workplace": "On-site",
-          "posted_at": "",
-          "score": 3,
-          "specialties": [
-            "generalist"
-          ]
-        },
-        {
-          "title": "Senior 3D Artist",
-          "url": "https://www.workwithindies.com/careers/triband-senior-3d-artist",
-          "source": "Work With Indies",
-          "country": "Copenhagen, DK",
-          "region": "other",
-          "description": "Triband | Copenhagen, DK",
-          "workplace": "On-site",
-          "posted_at": "",
-          "score": 3,
-          "specialties": [
-            "generalist"
-          ]
-        },
-        {
-          "title": "Vehicle / Hard-Surface Concept & 3D Artist",
-          "url": "https://www.workwithindies.com/careers/mad-mabel-vehicle-hard-surface-concept-3d-artist",
-          "source": "Work With Indies",
-          "country": "CET ± 4 hours",
-          "region": "other",
-          "description": "Mad Mabel | CET ± 4 hours",
-          "workplace": "On-site",
-          "posted_at": "",
-          "score": 2,
-          "specialties": [
-            "generalist"
-          ]
         }
       ]
     },
     {
       "slug": "technical_artist",
       "label": "Technical Artist",
-      "job_count": 9,
+      "job_count": 8,
       "jobs": [
         {
           "title": "3D Vfx Technical Artist Ref 24 572",
@@ -2780,20 +2721,6 @@
           ]
         },
         {
-          "title": "Lighting Technical Director (Junior & Mid- Fixed Term Contract)",
-          "url": "https://www.disneycareers.com/en/job/mumbai/lighting-technical-director-junior-and-mid-fixed-term-contract/391/103243200976",
-          "source": "Disney",
-          "country": "Mumbai,  India",
-          "region": "other",
-          "description": "Industrial Light & Magic | Mumbai,  India",
-          "workplace": "On-site",
-          "posted_at": "",
-          "score": 3,
-          "specialties": [
-            "technical_artist"
-          ]
-        },
-        {
           "title": "Senior Unity Tools Developer (Core Tech)",
           "url": "https://www.workwithindies.com/careers/triband-senior-unity-tools-developer-core-tech",
           "source": "Work With Indies",
@@ -2812,7 +2739,7 @@
     {
       "slug": "vfx_fx",
       "label": "VFX / FX",
-      "job_count": 6,
+      "job_count": 7,
       "jobs": [
         {
           "title": "3D Vfx Technical Artist Ref 24 572",
@@ -2827,6 +2754,22 @@
           "specialties": [
             "technical_artist",
             "vfx_fx"
+          ]
+        },
+        {
+          "title": "[LONG-TERM] Technical Blender Artist for Mobile Game Advertising",
+          "url": "https://blenderartists.org/t/long-term-technical-blender-artist-for-mobile-game-advertising/1659499",
+          "source": "BlenderArtists Paid Jobs",
+          "country": "",
+          "region": "remote",
+          "description": "We’re looking for an experienced Blender Technical 3D Artist / Generalist for ongoing mobile game advertising production.\nThis is not primarily a modeling role. We need someone who is strong in rigid-body physics, destruction, object interactions, large-scene optimization and gameplay-style",
+          "workplace": "",
+          "posted_at": "2026-12-04",
+          "score": 8,
+          "specialties": [
+            "3d_modeler",
+            "vfx_fx",
+            "generalist"
           ]
         },
         {
@@ -2923,47 +2866,47 @@
           ]
         },
         {
-          "title": "Diseñador Multimedia y Motion Graphics",
-          "url": "https://www.computrabajo.com.mx/ofertas-de-trabajo/oferta-de-trabajo-de-disenador-multimedia-y-motion-graphics-2d-y-3d-en-benito-juarez-9C4599F9FB625DF561373E686DCF3405#lc=ListOffers-Score3-0",
-          "source": "Computrabajo",
-          "country": "Mexico",
-          "region": "latin_america",
-          "description": " - Juárez, Ciudad",
-          "workplace": "",
-          "posted_at": "",
-          "score": 4,
-          "specialties": [
-            "editor",
-            "video_production"
-          ]
-        },
-        {
-          "title": "Diseñador Multimedia y Motion Graphics",
-          "url": "https://www.computrabajo.com.mx/ofertas-de-trabajo/oferta-de-trabajo-de-disenador-multimedia-y-motion-graphics-2d-y-3d-en-benito-juarez-9C4599F9FB625DF561373E686DCF3405#lc=ListOffers-Score4-0",
-          "source": "Computrabajo",
-          "country": "Mexico",
-          "region": "latin_america",
-          "description": " - Juárez, Ciudad",
-          "workplace": "",
-          "posted_at": "",
-          "score": 4,
-          "specialties": [
-            "editor",
-            "video_production"
-          ]
-        },
-        {
-          "title": "Associate Video Editor",
-          "url": "https://www.disneycareers.com/en/job/bristol/associate-video-editor/391/104085797808",
+          "title": "Hulu and Walt Disney Alternative Studio Unscripted Production & Post Production Intern, Spring 2027",
+          "url": "https://www.disneycareers.com/en/job/burbank/hulu-and-walt-disney-alternative-studio-unscripted-production-and-post-production-intern-spring-2027/391/104184101392",
           "source": "Disney",
-          "country": "Bristol,  Connecticut",
+          "country": "Burbank,  California",
           "region": "other",
-          "description": "ESPN | Bristol,  Connecticut",
+          "description": "Disney Entertainment Television | Burbank,  California",
           "workplace": "On-site",
           "posted_at": "",
-          "score": 4,
+          "score": 5,
           "specialties": [
             "editor"
+          ]
+        },
+        {
+          "title": "Diseñador Multimedia y Motion Graphics",
+          "url": "https://www.computrabajo.com.mx/ofertas-de-trabajo/oferta-de-trabajo-de-disenador-multimedia-y-motion-graphics-2d-y-3d-en-benito-juarez-9C4599F9FB625DF561373E686DCF3405#lc=ListOffers-Score3-1",
+          "source": "Computrabajo",
+          "country": "Mexico",
+          "region": "latin_america",
+          "description": " - Juárez, Ciudad",
+          "workplace": "",
+          "posted_at": "",
+          "score": 4,
+          "specialties": [
+            "editor",
+            "video_production"
+          ]
+        },
+        {
+          "title": "Diseñador Multimedia y Motion Graphics",
+          "url": "https://www.computrabajo.com.mx/ofertas-de-trabajo/oferta-de-trabajo-de-disenador-multimedia-y-motion-graphics-2d-y-3d-en-benito-juarez-9C4599F9FB625DF561373E686DCF3405#lc=ListOffers-Score4-1",
+          "source": "Computrabajo",
+          "country": "Mexico",
+          "region": "latin_america",
+          "description": " - Juárez, Ciudad",
+          "workplace": "",
+          "posted_at": "",
+          "score": 4,
+          "specialties": [
+            "editor",
+            "video_production"
           ]
         },
         {
@@ -2983,92 +2926,9 @@
       ]
     },
     {
-      "slug": "video_production",
-      "label": "Video Production",
-      "job_count": 5,
-      "jobs": [
-        {
-          "title": "Production Assistant (Short Term Assignment)",
-          "url": "https://www.disneycareers.com/en/job/emeryville/production-assistant-short-term-assignment/391/104097689152",
-          "source": "Disney",
-          "country": "Emeryville,  California",
-          "region": "other",
-          "description": "Pixar Animation Studios | Emeryville,  California",
-          "workplace": "On-site",
-          "posted_at": "",
-          "score": 9,
-          "specialties": [
-            "3d_animator",
-            "production",
-            "video_production"
-          ]
-        },
-        {
-          "title": "PostHog is hiring for a position of Animator & Motion Graphics Designer in Remote",
-          "url": "https://dribbble.com/jobs/312023-Animator-Motion-Graphics-Designer?source=feed",
-          "source": "Dribbble Jobs",
-          "country": "Remote",
-          "region": "remote",
-          "description": "",
-          "workplace": "",
-          "posted_at": "2026-11-29",
-          "score": 7,
-          "specialties": [
-            "3d_animator",
-            "editor",
-            "video_production"
-          ]
-        },
-        {
-          "title": "Diseñador Multimedia y Motion Graphics",
-          "url": "https://www.computrabajo.com.mx/ofertas-de-trabajo/oferta-de-trabajo-de-disenador-multimedia-y-motion-graphics-2d-y-3d-en-benito-juarez-9C4599F9FB625DF561373E686DCF3405#lc=ListOffers-Score3-0",
-          "source": "Computrabajo",
-          "country": "Mexico",
-          "region": "latin_america",
-          "description": " - Juárez, Ciudad",
-          "workplace": "",
-          "posted_at": "",
-          "score": 4,
-          "specialties": [
-            "editor",
-            "video_production"
-          ]
-        },
-        {
-          "title": "Diseñador Multimedia y Motion Graphics",
-          "url": "https://www.computrabajo.com.mx/ofertas-de-trabajo/oferta-de-trabajo-de-disenador-multimedia-y-motion-graphics-2d-y-3d-en-benito-juarez-9C4599F9FB625DF561373E686DCF3405#lc=ListOffers-Score4-0",
-          "source": "Computrabajo",
-          "country": "Mexico",
-          "region": "latin_america",
-          "description": " - Juárez, Ciudad",
-          "workplace": "",
-          "posted_at": "",
-          "score": 4,
-          "specialties": [
-            "editor",
-            "video_production"
-          ]
-        },
-        {
-          "title": "Game Design Consultant (Camera-Controlled Fitness Games)",
-          "url": "https://mx.ingamejob.com/en/job/game-design-consultant-camera-controlled-fitness-games",
-          "source": "InGameJob",
-          "country": "Mexico",
-          "region": "latin_america",
-          "description": "Dewais - Remote - Senior - Part time",
-          "workplace": "remote",
-          "posted_at": "",
-          "score": 4,
-          "specialties": [
-            "video_production"
-          ]
-        }
-      ]
-    },
-    {
       "slug": "writer",
       "label": "Writing / Content",
-      "job_count": 4,
+      "job_count": 5,
       "jobs": [
         {
           "title": "STREAMER / GAMING  CONTENT CREATOR",
@@ -3093,6 +2953,20 @@
           "description": "Build a thriving creator community and make Jestr the best place to be a gaming content creator. Tags: [Marketing & Community] [Full Time]",
           "workplace": "",
           "posted_at": "2026-11-30",
+          "score": 2,
+          "specialties": [
+            "writer"
+          ]
+        },
+        {
+          "title": "Operador de Preprensa Editorial",
+          "url": "https://www.computrabajo.com.mx/ofertas-de-trabajo/oferta-de-trabajo-de-operador-de-preprensa-editorial-editorial-en-naucalpan-de-juarez-AD81C853458AF19361373E686DCF3405#lc=ListOffers-Score3-12",
+          "source": "Computrabajo",
+          "country": "Mexico",
+          "region": "latin_america",
+          "description": " - Juárez, Estado",
+          "workplace": "",
+          "posted_at": "",
           "score": 2,
           "specialties": [
             "writer"
@@ -3124,6 +2998,139 @@
           "score": 2,
           "specialties": [
             "writer"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "3d_modeler",
+      "label": "3D Modeler",
+      "job_count": 4,
+      "jobs": [
+        {
+          "title": "Senior/Middle 3D Modeler (Unity)",
+          "url": "https://mx.ingamejob.com/en/job/seniormiddle-3d-modeler-unity",
+          "source": "InGameJob",
+          "country": "Mexico",
+          "region": "latin_america",
+          "description": "tinyBuild - Remote - Senior - Full time",
+          "workplace": "remote",
+          "posted_at": "",
+          "score": 9,
+          "specialties": [
+            "3d_modeler"
+          ]
+        },
+        {
+          "title": "[LONG-TERM] Technical Blender Artist for Mobile Game Advertising",
+          "url": "https://blenderartists.org/t/long-term-technical-blender-artist-for-mobile-game-advertising/1659499",
+          "source": "BlenderArtists Paid Jobs",
+          "country": "",
+          "region": "remote",
+          "description": "We’re looking for an experienced Blender Technical 3D Artist / Generalist for ongoing mobile game advertising production.\nThis is not primarily a modeling role. We need someone who is strong in rigid-body physics, destruction, object interactions, large-scene optimization and gameplay-style",
+          "workplace": "",
+          "posted_at": "2026-12-04",
+          "score": 8,
+          "specialties": [
+            "3d_modeler",
+            "vfx_fx",
+            "generalist"
+          ]
+        },
+        {
+          "title": "Diseñador SolidWorks + Soporte a Producción",
+          "url": "https://www.computrabajo.com.co/ofertas-de-trabajo/oferta-de-trabajo-de-disenador-solidworks-soporte-a-produccion-con-experiencia-en-giron-B49D23C8728116BA61373E686DCF3405#lc=ListOffers-Score3-18",
+          "source": "Computrabajo",
+          "country": "Colombia",
+          "region": "latin_america",
+          "description": " - Girón, Santander",
+          "workplace": "",
+          "posted_at": "",
+          "score": 4,
+          "specialties": [
+            "3d_modeler",
+            "cad_designer"
+          ]
+        },
+        {
+          "title": "Senior Environment Modeling Artist - Skydance",
+          "url": "https://www.entertainmentcareers.net/skydance/senior-environment-modeling-artist/job/532080/",
+          "source": "Entertainment Careers",
+          "country": "",
+          "region": "remote",
+          "description": "A s a Senior  Environment  Modeling  Artist you will be  involved in many aspects of the  film's ... more ",
+          "workplace": "",
+          "posted_at": "2026-11-30",
+          "score": 3,
+          "specialties": [
+            "3d_modeler"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "video_production",
+      "label": "Video Production",
+      "job_count": 4,
+      "jobs": [
+        {
+          "title": "PostHog is hiring for a position of Animator & Motion Graphics Designer in Remote",
+          "url": "https://dribbble.com/jobs/312023-Animator-Motion-Graphics-Designer?source=feed",
+          "source": "Dribbble Jobs",
+          "country": "Remote",
+          "region": "remote",
+          "description": "",
+          "workplace": "",
+          "posted_at": "2026-11-29",
+          "score": 7,
+          "specialties": [
+            "3d_animator",
+            "editor",
+            "video_production"
+          ]
+        },
+        {
+          "title": "Diseñador Multimedia y Motion Graphics",
+          "url": "https://www.computrabajo.com.mx/ofertas-de-trabajo/oferta-de-trabajo-de-disenador-multimedia-y-motion-graphics-2d-y-3d-en-benito-juarez-9C4599F9FB625DF561373E686DCF3405#lc=ListOffers-Score3-1",
+          "source": "Computrabajo",
+          "country": "Mexico",
+          "region": "latin_america",
+          "description": " - Juárez, Ciudad",
+          "workplace": "",
+          "posted_at": "",
+          "score": 4,
+          "specialties": [
+            "editor",
+            "video_production"
+          ]
+        },
+        {
+          "title": "Diseñador Multimedia y Motion Graphics",
+          "url": "https://www.computrabajo.com.mx/ofertas-de-trabajo/oferta-de-trabajo-de-disenador-multimedia-y-motion-graphics-2d-y-3d-en-benito-juarez-9C4599F9FB625DF561373E686DCF3405#lc=ListOffers-Score4-1",
+          "source": "Computrabajo",
+          "country": "Mexico",
+          "region": "latin_america",
+          "description": " - Juárez, Ciudad",
+          "workplace": "",
+          "posted_at": "",
+          "score": 4,
+          "specialties": [
+            "editor",
+            "video_production"
+          ]
+        },
+        {
+          "title": "Game Design Consultant (Camera-Controlled Fitness Games)",
+          "url": "https://mx.ingamejob.com/en/job/game-design-consultant-camera-controlled-fitness-games",
+          "source": "InGameJob",
+          "country": "Mexico",
+          "region": "latin_america",
+          "description": "Dewais - Remote - Senior - Part time",
+          "workplace": "remote",
+          "posted_at": "",
+          "score": 4,
+          "specialties": [
+            "video_production"
           ]
         }
       ]
@@ -3173,92 +3180,6 @@
           "score": 5,
           "specialties": [
             "2d_artist"
-          ]
-        }
-      ]
-    },
-    {
-      "slug": "3d_modeler",
-      "label": "3D Modeler",
-      "job_count": 3,
-      "jobs": [
-        {
-          "title": "Senior/Middle 3D Modeler (Unity)",
-          "url": "https://mx.ingamejob.com/en/job/seniormiddle-3d-modeler-unity",
-          "source": "InGameJob",
-          "country": "Mexico",
-          "region": "latin_america",
-          "description": "tinyBuild - Remote - Senior - Full time",
-          "workplace": "remote",
-          "posted_at": "",
-          "score": 9,
-          "specialties": [
-            "3d_modeler"
-          ]
-        },
-        {
-          "title": "Diseñador SolidWorks + Soporte a Producción",
-          "url": "https://www.computrabajo.com.co/ofertas-de-trabajo/oferta-de-trabajo-de-disenador-solidworks-soporte-a-produccion-con-experiencia-en-giron-B49D23C8728116BA61373E686DCF3405#lc=ListOffers-Score3-14",
-          "source": "Computrabajo",
-          "country": "Colombia",
-          "region": "latin_america",
-          "description": " - Girón, Santander",
-          "workplace": "",
-          "posted_at": "",
-          "score": 4,
-          "specialties": [
-            "3d_modeler",
-            "cad_designer"
-          ]
-        },
-        {
-          "title": "Senior Environment Modeling Artist - Skydance",
-          "url": "https://www.entertainmentcareers.net/skydance/senior-environment-modeling-artist/job/532080/",
-          "source": "Entertainment Careers",
-          "country": "",
-          "region": "remote",
-          "description": "A s a Senior  Environment  Modeling  Artist you will be  involved in many aspects of the  film's ... more ",
-          "workplace": "",
-          "posted_at": "2026-11-30",
-          "score": 3,
-          "specialties": [
-            "3d_modeler"
-          ]
-        }
-      ]
-    },
-    {
-      "slug": "compositor",
-      "label": "Compositor",
-      "job_count": 2,
-      "jobs": [
-        {
-          "title": "Freemotion Studio is hiring Freemotion Studio hiring animation artists (Remote Job)",
-          "url": "https://remotegamejobs.com/jobs/freemotion-studio-freemotion-studio-hiring-animation-artists-remote-job",
-          "source": "Remote Game Jobs",
-          "country": "Remote",
-          "region": "remote",
-          "description": "Freemotion studio is hiring animation artists to collaborate on an in development multiplayer arena fighting game. The game style is a fusion between martial arts and magic. Gameplay is fluid, immersive and intentional",
-          "workplace": "",
-          "posted_at": "2026-11-27",
-          "score": 5,
-          "specialties": [
-            "3d_animator",
-            "compositor"
-          ]
-        },
-        {
-          "title": "Flame Artist - Framestore",
-          "url": "https://www.entertainmentcareers.net/framestore/flame-artist/job/537078/",
-          "source": "Entertainment Careers",
-          "country": "",
-          "region": "remote",
-          "description": "Framestore Integrated Advertising are always on the look out for exceptional talent to join our award ... more ",
-          "workplace": "",
-          "posted_at": "2026-12-02",
-          "score": 2,
-          "specialties": [
-            "compositor"
           ]
         }
       ]
@@ -3371,6 +3292,27 @@
       ]
     },
     {
+      "slug": "compositor",
+      "label": "Compositor",
+      "job_count": 1,
+      "jobs": [
+        {
+          "title": "Flame Artist - Framestore",
+          "url": "https://www.entertainmentcareers.net/framestore/flame-artist/job/537078/",
+          "source": "Entertainment Careers",
+          "country": "",
+          "region": "remote",
+          "description": "Framestore Integrated Advertising are always on the look out for exceptional talent to join our award ... more ",
+          "workplace": "",
+          "posted_at": "2026-12-02",
+          "score": 2,
+          "specialties": [
+            "compositor"
+          ]
+        }
+      ]
+    },
+    {
       "slug": "rigger",
       "label": "Rigger",
       "job_count": 0,
@@ -3391,7 +3333,7 @@
     {
       "slug": "other",
       "label": "Other",
-      "job_count": 50,
+      "job_count": 49,
       "jobs": [
         {
           "title": "Mechanical/Industrial Engineer for Production-Ready 2d/3d Drawings",
@@ -3413,7 +3355,7 @@
           "region": "us_canada_europe",
           "description": "THE CHALLENGE\r\nOne building, 80 ft of slope. We are developing an upscale boutique hotel in\r\nthe Texas Hill Country. The current approved scheme is a campus of separate\r\nbuildings. We want to consolidate that campus into ONE building stepped into\r\nthe hillside, using the natural grade to place lower... | Skills: Concept Design, 3D Design Services, 3D Modeling",
           "workplace": "Remote",
-          "posted_at": "2026-12-04",
+          "posted_at": "2026-12-05",
           "score": 6,
           "specialties": []
         },
@@ -3425,7 +3367,7 @@
           "region": "us_canada_europe",
           "description": "I need several changes, addition and details and accessories for cyclists bodies , faces, accessories and bicycle to be fixed in blenser. I need several changes, addition and details and accessories for cyclists bodies , faces, accessories and bicycle to be fixed in blenser. | Skills: 3D Modeling, 3D Sculpting Design, Blender 3D Modeling Services",
           "workplace": "Remote",
-          "posted_at": "2026-12-04",
+          "posted_at": "2026-12-05",
           "score": 6,
           "specialties": []
         },
@@ -3490,18 +3432,6 @@
           "specialties": []
         },
         {
-          "title": "Wedding Ring CAD",
-          "url": "https://www.cadcrowd.com/job/11093-wedding-ring-cad",
-          "source": "CadCrowd",
-          "country": "United States",
-          "region": "us_canada_europe",
-          "description": "Hi, I'm looking for a production-ready CAD model of the attached custom ring. The ring is US size 9.75. I'd like the model to reproduce the reference as closely as practical, including the wide segmented band, recessed dark channels, raised center bezel, and round teal cabochon.\r\n\r\nThe final ring wi... | Skills: 3D Design Services, 3D Modeling, Engineering Design",
-          "workplace": "Remote",
-          "posted_at": "2026-11-28",
-          "score": 4,
-          "specialties": []
-        },
-        {
           "title": "ANSYS project",
           "url": "https://www.cadcrowd.com/job/10885-ansys-project",
           "source": "CadCrowd",
@@ -3538,6 +3468,18 @@
           "specialties": []
         },
         {
+          "title": "Steel Roof Truss Structural Modeling and Analysis in Revit and Robot",
+          "url": "https://www.cadcrowd.com/job/12311-steel-roof-truss-structural-modeling-and-analysis",
+          "source": "CadCrowd",
+          "country": "Ukraine",
+          "region": "us_canada_europe",
+          "description": "I am looking for a structural engineering professional experienced in Autodesk Revit and Autodesk Robot Structural Analysis.\r\n\r\nThe project involves a steel roof truss. I need technical assistance with:\r\n\r\n* Creating a 3D structural model in Revit.\r\n* Developing the structural analysis model.\r\n* Per... | Skills: Revit Design Services, Structural Engineering, BIM Modeling Services",
+          "workplace": "Remote",
+          "posted_at": "2026-12-04",
+          "score": 2,
+          "specialties": []
+        },
+        {
           "title": "Capsule House Design",
           "url": "https://www.cadcrowd.com/job/12296-capsule-house-design",
           "source": "CadCrowd",
@@ -3557,7 +3499,7 @@
           "region": "us_canada_europe",
           "description": "We're The Festival Crowd and We Are Halo, UK outdoor event organisers. We need scaled CAD site plans for seven 2027 events, for Safety Advisory Group and licensing submissions. Each plan needs the layout, emergency and access routes, zones, and infrastructure (stages, bars, traders, toilets, fencing... | Skills: Architectural Site Plans, CAD Drafting Services, 3D Design Services",
           "workplace": "Remote",
-          "posted_at": "2026-12-03",
+          "posted_at": "2026-12-04",
           "score": 2,
           "specialties": []
         },
@@ -3586,32 +3528,8 @@
           "specialties": []
         },
         {
-          "title": "EDGECAM experienced person",
-          "url": "https://www.cadcrowd.com/job/12171-edgecam-experienced-person",
-          "source": "CadCrowd",
-          "country": "United States",
-          "region": "us_canada_europe",
-          "description": "Hello, I need help with a report I am putting together on one of my products regarding EdgeCam in terms of manufacturing feasibility. I have a list of screenshots I need from the software in terms of how a part is machined, machine selection, tool paths, machining simulation etc. And also some exemp... | Skills: CNC Programming, Mechanical Design Services, Manufacturing Drawings, Engineering Design",
-          "workplace": "Remote",
-          "posted_at": "2026-11-28",
-          "score": 2,
-          "specialties": []
-        },
-        {
           "title": "Legal Counsel (Product & Privacy)",
           "url": "https://mx.ingamejob.com/en/job/legal-counsel-product-privacy",
-          "source": "InGameJob",
-          "country": "Mexico",
-          "region": "latin_america",
-          "description": "VIZOR APPS LIMITED - Remote - Senior - Full time",
-          "workplace": "remote",
-          "posted_at": "",
-          "score": 2,
-          "specialties": []
-        },
-        {
-          "title": "AI Engineer (AI pipelines & automation)",
-          "url": "https://mx.ingamejob.com/en/job/ai-engineer-ai-pipelines-automation",
           "source": "InGameJob",
           "country": "Mexico",
           "region": "latin_america",
@@ -3772,6 +3690,18 @@
           "country": "Mexico",
           "region": "latin_america",
           "description": "Values Value - Remote - Senior - Full time",
+          "workplace": "remote",
+          "posted_at": "",
+          "score": 2,
+          "specialties": []
+        },
+        {
+          "title": "AI Engineer (AI pipelines & automation)",
+          "url": "https://mx.ingamejob.com/en/job/ai-engineer-ai-pipelines-automation",
+          "source": "InGameJob",
+          "country": "Mexico",
+          "region": "latin_america",
+          "description": "VIZOR APPS LIMITED - Remote - Senior - Full time",
           "workplace": "remote",
           "posted_at": "",
           "score": 2,
